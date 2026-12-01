@@ -24,6 +24,8 @@ Perl なしで動く naggy-backend の Go 版からなります。
 `aka:kou` と入力して Space を押すと、「あか」と読む漢字が並び、「こう」とも
 読む字 (紅・垢) が強調されます (黄色)。青い枠は今の候補です。
 
+![aka:kou を単漢字変換する様子 (アニメーション)](docs/images/demo-tankanji.gif)
+
 ![aka:kou と入力したところ](docs/images/input-tankanji.png)
 
 ![単漢字変換の候補ウィンドウ](docs/images/candidates-tankanji.png)
@@ -35,6 +37,8 @@ Perl なしで動く naggy-backend の Go 版からなります。
 と読む単語の候補が並び、「ばける」(化ける) の字を含む「悪化」が強調されます。
 大文字で始めた `Akka:bakeru` + Space でも同じですが、Shift+Space のほうが
 指への負担が少なくおすすめです。
+
+![akka:bakeru を Shift+Space で単語変換する様子 (アニメーション)](docs/images/demo-word.gif)
 
 ![akka:bakeru と入力したところ](docs/images/input-word.png)
 
